@@ -221,3 +221,47 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+credentials.json
+secrets/
+*.pem
+*.key
+
+# Cloud credentials
+.aws/
+.snowflake/
+profiles.yml
+
+# Local data files
+data/raw/
+data/processed/
+data/quarantine/
+
+# Logs
+logs/
+*.log
+
+# dbt
+target/
+dbt_packages/
+
+# Airflow
+airflow.db
+airflow/logs/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
